@@ -1,30 +1,28 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:1f6feb&height=200&section=header&text=Imad%20B.&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=34&desc=automation%20%E2%80%A2%20trading%20systems%20%E2%80%A2%20bots%20%E2%80%A2%20multilingual%20web&descAlignY=55&descSize=17&descColor=58a6ff"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:1f6feb&height=200&section=header&text=Imad%20B.&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=34&desc=automation%20%E2%80%A2%20pipelines%20%E2%80%A2%20bots%20%E2%80%A2%20multilingual%20web&descAlignY=55&descSize=17&descColor=58a6ff"/>
 
 </div>
 
 ## I build systems that work while you sleep.
 
 Developer based in **Algeria**. I design and ship automation end-to-end —
-from **delta-neutral trading engines** watching perpetual markets, to
-**lead pipelines** that find, enrich and pitch clients, to **Telegram bots**
-running bookings for local businesses.
+**lead pipelines** that find, enrich and pitch clients, **bots** running
+bookings for local businesses, and **tools** that hunt open-source bounties
+before the crowd sees them.
 
 Python and TypeScript. Fast shipping, honest docs — every repo here is a
 tool I actually run.
 
 ### Featured work
 
-**▶ Live: [funding-arb.github.io monitor](https://imadbour3302-ship-it.github.io) — real market data, in your browser.**
+**▶ Live: [bounty radar](https://imadbour3302-ship-it.github.io) — fresh GitHub bounties ranked in your browser.**
 
 | Project | What it does | Stack |
 |---|---|---|
-| [**imadbour3302-ship-it.github.io**](https://github.com/imadbour3302-ship-it/imadbour3302-ship-it.github.io) | **Live funding-arbitrage monitor** — pulls Binance + Bybit perpetuals in-browser, ranks spreads, refreshes every minute. Zero backend | `JS` `public APIs` |
-| [**funding-arb-bot**](https://github.com/imadbour3302-ship-it/funding-arb-bot) | The engine that trades those spreads — delta-neutral positions, dry-run first, honest risk model | `Python` `ccxt` |
-| [**funding-mcp**](https://github.com/imadbour3302-ship-it/funding-mcp) | MCP server exposing live funding data as agent tools — zero-dependency stdio JSON-RPC | `Node.js` `MCP` |
+| [**imadbour3302-ship-it.github.io**](https://github.com/imadbour3302-ship-it/imadbour3302-ship-it.github.io) | **Live open-source bounty radar** — scans GitHub's issue API in-browser, parses reward amounts, ranks what's fresh | `JS` `public APIs` |
+| [**bounty-sniper**](https://github.com/imadbour3302-ship-it/bounty-sniper) | The CLI behind the radar — diffs aggregated feeds, hunts new issues, filters verified dead ends. Speed is the only edge | `Node.js` |
 | [**lead-engine**](https://github.com/imadbour3302-ship-it/lead-engine) | Client-acquisition pipeline: 7 job boards → company enrichment → multilingual outreach drafts → local dashboard | `Node.js` `Python` |
-| [**bounty-sniper**](https://github.com/imadbour3302-ship-it/bounty-sniper) | Fresh GitHub bounty scanner — diffs aggregated feeds, hunts new issues, filters verified dead ends. Speed is the only edge | `Node.js` |
 | [**business-bot**](https://github.com/imadbour3302-ship-it/business-bot) | Telegram bot for local businesses — services, pricing, booking, owner alerts. Zero-code per-client config via YAML | `Python` `telegram` |
 | [**capturedoc-website**](https://github.com/imadbour3302-ship-it/capturedoc-website) | Multilingual corporate site — FR / EN / AR with full RTL support | `Next.js 16` `Tailwind 4` |
 
@@ -49,7 +47,7 @@ tool I actually run.
 
 <div align="center">
 
-<sub>Open to freelance automation work and bounties — trading systems · pipelines · bots · multilingual products.</sub>
+<sub>Open to freelance automation work and bounties — pipelines · bots · multilingual products.</sub>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1f6feb,50:161b22,100:0d1117&height=110&section=footer"/>
 
