@@ -16,9 +16,13 @@ tool I actually run.
 
 ### Featured work
 
+**▶ Live: [funding-arb.github.io monitor](https://imadbour3302-ship-it.github.io) — real market data, in your browser.**
+
 | Project | What it does | Stack |
 |---|---|---|
-| [**funding-arb-bot**](https://github.com/imadbour3302-ship-it/funding-arb-bot) | Funding-rate arbitrage engine — opens delta-neutral positions across perp exchanges when net spread beats threshold. Dry-run first, honest risk model | `Python` `ccxt` |
+| [**imadbour3302-ship-it.github.io**](https://github.com/imadbour3302-ship-it/imadbour3302-ship-it.github.io) | **Live funding-arbitrage monitor** — pulls Binance + Bybit perpetuals in-browser, ranks spreads, refreshes every minute. Zero backend | `JS` `public APIs` |
+| [**funding-arb-bot**](https://github.com/imadbour3302-ship-it/funding-arb-bot) | The engine that trades those spreads — delta-neutral positions, dry-run first, honest risk model | `Python` `ccxt` |
+| [**funding-mcp**](https://github.com/imadbour3302-ship-it/funding-mcp) | MCP server exposing live funding data as agent tools — zero-dependency stdio JSON-RPC | `Node.js` `MCP` |
 | [**lead-engine**](https://github.com/imadbour3302-ship-it/lead-engine) | Client-acquisition pipeline: 7 job boards → company enrichment → multilingual outreach drafts → local dashboard | `Node.js` `Python` |
 | [**bounty-sniper**](https://github.com/imadbour3302-ship-it/bounty-sniper) | Fresh GitHub bounty scanner — diffs aggregated feeds, hunts new issues, filters verified dead ends. Speed is the only edge | `Node.js` |
 | [**business-bot**](https://github.com/imadbour3302-ship-it/business-bot) | Telegram bot for local businesses — services, pricing, booking, owner alerts. Zero-code per-client config via YAML | `Python` `telegram` |
